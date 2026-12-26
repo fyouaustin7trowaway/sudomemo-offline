@@ -1,0 +1,3 @@
+2026-12-25 23:40:03 Offline Sudomemo 1.10 was started
+2026-12-25 23:40:03 [>] Downloading flipnote.js, the player for original Flipnotes
+2026-12-25 23:40:04 [>] Downloading the list of trusted website certificates

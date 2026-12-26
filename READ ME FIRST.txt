@@ -1,0 +1,108 @@
+OFFLINE SUDOMEMO
+
+Saved copies of Sudomemo pages that you can browse on your own computer, even without the
+internet: Flipnotes, stars, comments, channels and profiles. You can save more creators
+yourself, and merge your collection with other people's.
+
+
+HOW TO START
+
+Windows 10 or 11
+  1. Is this folder still inside a .zip file? Then right-click the .zip, choose
+     "Extract All...", and open the folder that appears.
+  2. Double-click "Start Offline Sudomemo (Windows)".
+  3. If Windows shows a warning because the file came from the internet, click "Run".
+     If it says "Windows protected your PC", click "More info", then "Run anyway".
+
+Mac
+  1. Double-click "Start Offline Sudomemo (Mac)".
+  2. If your Mac does not want to open it: open System Settings > Privacy & Security,
+     scroll down and click "Open Anyway". On an older Mac, right-click the file and
+     choose Open.
+
+Linux
+  Right-click "Start Offline Sudomemo (Linux)" and choose "Run as a Program".
+
+If that does not work on a Mac or on Linux: open a terminal, type  sh  and a space, drag
+the start file into the window, and press Return.
+
+The first start needs the internet, because it downloads the parts that are missing
+(about 13 MB on Windows). After that it also works offline. Everything stays inside this
+folder and nothing is installed on your computer.
+
+Your web browser then opens with the pages. Keep the small black window open while you
+use them, and close it when you are done.
+
+
+WHAT YOU CAN DO
+
+Everything is under "My library", at the top of every page.
+
+  Add someone's library
+    Did someone send you their Offline Sudomemo .zip? Leave it in your Downloads folder:
+    "My library" finds it and shows a Merge button. You can also drop the .zip on the page.
+    Do not copy it over this folder, because that would replace your own library.
+
+  Save a creator
+    Paste the address of their profile page on sudomemo.net. Do it again later to update
+    them; the older numbers are kept, so you can compare.
+
+  Send your library to someone
+    "Make a .zip of everything" packs it into one file. "Make an empty copy" packs only
+    the program, for someone who wants to start their own.
+
+  Save the news, or a whole category of channels
+    "My library" has buttons for Sudomemo's news, every article since 2014, and for all
+    Weekly Topics there ever were. The other categories have one on their own page.
+
+  Long comment lists
+    The first 50 or so comments are saved with every Flipnote. When there are more than 200
+    others, "My library" asks whether you want them, because that can take hours. Everything
+    else goes on meanwhile, and if you do not answer, they are read last of all. If you say
+    no, the page of the Flipnote has a Resume button, and a Pause button while they are read.
+
+  Choose what is saved with it
+    When you add or update something, tick what you want for all of it: comments, playlists
+    and shelves, and genealogies, which are the originals and all spin-offs of its Flipnotes.
+    A genealogy can be huge, so you are asked first when it has more than 100 Flipnotes.
+
+  Send one creator or one Flipnote
+    Press "Export" on the page of a creator, a Flipnote or a group, or press "Choose several"
+    above a list. You get one .zip with just that and this program, in the folder "exports".
+    Whoever gets it can start it like this one, or merge it into their own library.
+
+  Put things in groups
+    "Groups", at the top, are your own collections of creators and single Flipnotes, for
+    example "Friends" or "Music videos". A group's page shows all their Flipnotes together.
+    Add someone on their page, or press "Choose several" above any list. Groups are part of
+    your library, so they go along when you send it to someone.
+
+  Choose what is saved first
+    Everything you add is listed under "Progress" in "My library". Drag a line to another
+    place, or use its arrows; the first one is done first. Each line can also be paused on
+    its own, and resumed later.
+
+  Add your own original Flipnotes (.ppm)
+    Only you can export them, with RexiMemo's Firefox add-on. "My library" explains how.
+
+
+GOOD TO KNOW
+
+  - Only start copies of this program that come from someone you trust. Merging is safe
+    either way: it only reads what is in the other library and never starts its program.
+  - Flipnotes, drawings and comments belong to the people who made them. If a creator asks
+    not to be included, please remove them ("My library" has a button for that).
+  - The program only reads pages that any visitor can see, slowly, and follows Sudomemo's
+    robots.txt. It never asks for a password. Sudomemo's pages also carry a notice saying
+    that automated tools are not authorized to access its content. Keep that in mind when
+    you decide whether to save more creators.
+  - This is an unofficial fan-made tool. Styles, icons and fonts belong to Sudomemo and its
+    licensors.
+
+
+WHAT IS IN THIS FOLDER
+
+  library.sqlite3   all the information
+  files             videos, original Flipnotes, pictures, and Sudomemo's look
+  program           the program itself, written in Python, and the parts it downloaded
+  exports           the .zip files you made, if any
